@@ -8,6 +8,6 @@ This is the technical documentation for the DARIAH contribution tool.
 
 
 ---
-[Previous](deploy) -
-[Next](es6)
+[Previous](Deploy) -
+[Next](ES6)
 
