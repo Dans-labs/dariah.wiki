@@ -1,4 +1,4 @@
 ---
-[top of the page](#top) -
-[repo](https://github.com/Dans-labs/dariah) -
-[website](https://dariah-beta.dans.knaw.nl/)
+[![contrib](Images/contrib-small.png)](https://dariah-beta.dans.knaw.nl/) -
+[GitHub](https://github.com/Dans-labs/dariah) -
+[TechDoc](https://dans-labs.github.io/dariah/)

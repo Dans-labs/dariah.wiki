@@ -1,10 +1,13 @@
-### [Home](Home)
+### About
+* [Home](Home)
+* [Team](Team)
+* [Background](Background)
 
-### Technical Design
+### User manual
 
-* [ES6](es6)
+#### Contributions
+* [Overview](Contrib-Overview)
+* [Edit](Contrib-Edit)
 
-### API docs
-
-[API](Api)
-
+#### Assessments
+* [Fill-out](Assessment-Fillout)
