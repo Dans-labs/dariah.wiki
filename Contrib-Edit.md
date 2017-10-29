@@ -1,6 +1,7 @@
 In order to edit a contribution (as well as to create/delete),
 you have to be logged in, and you have to have sufficient permissions for the contribution in question.
 
+# Towards the contribution data
 The best way to start is to go to 
 [My Items](https://dariah-beta.dans.knaw.nl/data/contrib/mylist)
 under contributions.
@@ -35,10 +36,12 @@ In general, when this application shows you an item for which so-called *details
 you will see those details below the fields of the icon,
 together with controls to ad/remove details.
 
+# Towards the edit form
 Let's open an edit form by clicking the pencil button.
 
 ![i](Shots/Contrib-Edit3.png)
 
+## Several kinds of fields
 Have a look at the various types of fields in which you can enter information:
 
 * **multiple/single choice fields**:
@@ -59,4 +62,14 @@ Have a look at the various types of fields in which you can enter information:
   If a field expects a number, it will notify you if your input is not a number.
   Some fields may use custom checks to help you enter proper values.
 
+# Saving your changes
+As soon as you have changed a value somewhere, the background of that value
+will change color, to indicate that the value is *dirty*, i.e. different from the value
+stored in the database.
 
+![i](Shots/Contrib-Edit5.png)
+
+You will also get an orange save button at the top left of your form.
+If you click it, all changes to your form will be saved.
+
+You can also undo your changes before saving: the form will be restored to the last-saved values.
