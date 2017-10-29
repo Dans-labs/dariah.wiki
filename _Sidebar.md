@@ -1,13 +1,13 @@
-### About
+## About
 * [Home](Home)
 * [Team](Team)
 * [Background](Background)
 
-### User manual
+## User manual
 
-#### Contributions
+### Contributions
 * [Overview](Contrib-Overview)
 * [Edit](Contrib-Edit)
 
-#### Assessments
+### Assessments
 * [Fill-out](Assessment-Fillout)
