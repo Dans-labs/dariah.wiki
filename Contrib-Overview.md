@@ -9,4 +9,4 @@ values in the various metadata fields.
 
 Here is an unfiltered overview.
 
-![i](Shots/Contrib-Overview.png1)
+![i](Shots/Contrib-Overview1.png)
