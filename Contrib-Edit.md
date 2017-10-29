@@ -46,7 +46,7 @@ Have a look at the various types of fields in which you can enter information:
   If the list is long, you can start typing to narrow down the choices, before you click on a choice.
   Some lists accept new values (e.g. the keywords list). Just type a new value and click as indicated
   in the picture.
-  ![i](Shots/Contrib-Edit3.png)
+  ![i](Shots/Contrib-Edit4.png)
 * **markdown fields**:
   most extended stretches of text use markdown fields. You can enter formatted text, with bold, italic,
   bulleted lists, numbered lists, section headings, images and hyperlinks, by means of a very simple
