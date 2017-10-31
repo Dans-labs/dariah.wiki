@@ -7,4 +7,4 @@ The Contrib tool implements a registry of *contributions* with supports
 a workflow of (self)-assessing and reviewing contributions.
 
 The specifications of the contribution data and the workflow steps can be found in
-the document [criteria](Documents/criteria.pdf).
+the document [criteria](Documents/d5-1.pdf).
