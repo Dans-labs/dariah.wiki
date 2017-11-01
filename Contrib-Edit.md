@@ -56,6 +56,11 @@ Have a look at the various types of fields in which you can enter information:
   syntax. Markdown is the new language on the web to write down your narrative,
   without being distracted by the quirks of HTML or word-processors such as Word.
   Here is a [list of what you can do](https://guides.github.com/features/mastering-markdown/#syntax). 
+  When you are editing a Markdown field, there will appear a cheatsheet just below your field:
+  ![i](Shots/Contrib-Edit6.png)
+  And when you click the markdown icon, you see how your formatted text will appear to the readers.
+  ![i](Shots/Contrib-Edit7.png)
+
 * **other fields**:
   Note that fields either accept a single value, or a list of values. If a field accepts a list,
   there are controls to add/remove members of the list.
