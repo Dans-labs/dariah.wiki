@@ -21,4 +21,4 @@ Read [more...](Contrib-Edit)
 If you have entered a contribution, you can start a
 [self-assessment](https://dariah-beta.dans.knaw.nl/data/assessment).
 
-Read [more...](Assessment-Fillout)
+Read [more...](Assessment-Entry)

@@ -7,13 +7,13 @@ The best way to start is to go to
 under contributions, select your contribution, open it,
 and press the plus button next to the assessments, below.
 
-![i](Shots/Assessment-Fillout1.png)
+![i](Shots/Assessment-Entry1.png)
 
 What you get as a result, is an empty assessment form:
 
 # Assessment form
 
-![i](Shots/Assessment-Fillout2.png)
+![i](Shots/Assessment-Entry2.png)
 
 ## Contribution part
 On top, there is a summary of the contribution you are assessing.
@@ -51,8 +51,8 @@ Your first view on the criteria entry forms will a long sequence of red-framed b
 one for each criterion.
 They are all in edit mode, so you can fill them out right away.
 
-### After filling out
-![i](Shots/Assessment-Fillout3.png)
+### After data entry
+![i](Shots/Assessment-Entry3.png)
 
 As soon as you have entered a score and a piece of evidence for a criterion,
 the red frame will change into green, and they will be shown in a more compact read-only mode.
@@ -60,7 +60,7 @@ the red frame will change into green, and they will be shown in a more compact r
 Your evidence will remain in view, unless you choose to collapse it. 
 
 ### Reviewers view
-![i](Shots/Assessment-Fillout4.png)
+![i](Shots/Assessment-Entry4.png)
 
 Note that you can filter the criteria entry records by score,
 in case you want to focus on e.g. the ones with the lowest score.
