@@ -7,6 +7,9 @@ The best way to start is to go to
 under contributions, select your contribution, open it,
 and press the plus button next to the assessments, below.
 
+However, if you want to assess a contribution that has not been written by you, but for which you have rights,
+you have to look it up under all contributions first.
+
 ![i](Shots/Assessment-Entry1.png)
 
 What you get as a result, is an empty assessment form:
