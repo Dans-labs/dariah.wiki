@@ -10,4 +10,4 @@
 * [Submit contribution](Submit-Contribution)
 
 ### Assessments
-* [Entry](Assessment-Entry)
+* [Self-assessment](self-assessment)
