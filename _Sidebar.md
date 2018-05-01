@@ -7,7 +7,7 @@
 
 ### Contributions
 * [Contributions overview](Contributions-Overview)
-* [Edit](Contrib-Edit)
+* [Submit contribution](Submit-Contribution)
 
 ### Assessments
 * [Entry](Assessment-Entry)
