@@ -6,7 +6,7 @@
 ## User manual
 
 ### Contributions
-* [Overview](Contrib-Overview)
+* [Overview](Contributions-Overview)
 * [Edit](Contrib-Edit)
 
 ### Assessments
