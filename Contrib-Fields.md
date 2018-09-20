@@ -40,7 +40,13 @@ The kind of data in a field:
 
 # Field table
 
-Label | field name in API | data type | multiplicity | kind | description&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.
+<style>
+table {
+    width:100%;
+}
+</style>
+
+Label | field name in API | data type | multiplicity | kind | description
 --- | --- | --- | --- | --- | ---
 title | Title | string | `1` | CM | Title of the contribution
 year | Year | [year](https://dariah-beta.dans.knaw.nl/data/year/list) | `1` | CM | year in which the contribution was published/delivered
