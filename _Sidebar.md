@@ -6,9 +6,10 @@
 ## User manual
 
 ### Contributions
-* [Overview](Contrib-Overview)
-* [Edit](Contrib-Edit)
+* [Contributions overview](Contributions-Overview)
+* [Create contribution](Create-Contribution)
 * [Fields](Contrib-Fields)
 
 ### Assessments
-* [Entry](Assessment-Entry)
+* [Self-assessment](self-assessment)
+* [Review](review)
