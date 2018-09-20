@@ -62,6 +62,6 @@ How many values the field can take:
 
 The kind of data in a field:
 
-* CM = Core Metadata: essential metadata of the contribution
-* SYS = system information
+* CM = Core Metadata: essential metadata of the contribution; in import scripts: only supply these fields;
+* SYS = system information: the system manages these fields, they cannot be imported.
 
