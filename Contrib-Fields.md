@@ -41,7 +41,7 @@ The kind of data in a field:
 # Field table
 
 Label | field name in API | data type | multiplicity | kind | description
---- | --- | --- | ---
+--- | --- | --- | --- | --- | ---
 title | Title | string | `1` | CM | Title of the contribution
 year | Year | [year](https://dariah-beta.dans.knaw.nl/data/year/list) | `1` | CM | year in which the contribution was published/delivered
 country | Country | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) | `1` | CM | country where the contribution is "owned"/administered
@@ -54,11 +54,11 @@ contactPersonName | contact person | string | `1` | CM | full name of the person
 contactPersonEmail | contact email | email | `+` | CM | a list of emails through which the contact person can be reached
 urlContribution | Contribution url | url | `+` | CM | a list of urls that point to the contribution online
 urlAcademic | Academic url | url | `+` | CM | a list of urls of academic publications that are central to the contribution
-tadirahObject | Object(s) | [tadirahObject](https://dariah-beta.dans.knaw.nl/data/tadirahObject/list) | `*` | CM | [TADIRAH classifier for research objects](http://tadirah.dariah.eu/vocab/index.php).
-tadirahActivity | Activity(ies) | [tadirahActivity](https://dariah-beta.dans.knaw.nl/data/tadirahActivity/list) | `*` | CM | [TADIRAH classifier for research activities](http://tadirah.dariah.eu/vocab/index.php).
-tadirahTechnique | Technique(s) | [tadirahTechnique](https://dariah-beta.dans.knaw.nl/data/tadirahTechnique/list) | `*` | CM | [TADIRAH classifier for research techniques](http://tadirah.dariah.eu/vocab/index.php).
-discipline | Disciplines | [discipline](https://dariah-beta.dans.knaw.nl/data/discipline/list) | * | CM | Disciplines associated with the contribution. This is an open list. You can add a new discipline if the one you are looking for is not in the list. Please use with restraint!
-keyword | Keywords | [keyword](https://dariah-beta.dans.knaw.nl/data/keyword/list) | * | CM | Keywords associated with the contribution. This is an open list. Add new keywords freely.
+tadirahObject | Object(s) | [tadirahObject](https://dariah-beta.dans.knaw.nl/data/tadirahObject/filter) | `*` | CM | [TADIRAH classifier for research objects](http://tadirah.dariah.eu/vocab/index.php).
+tadirahActivity | Activity(ies) | [tadirahActivity](https://dariah-beta.dans.knaw.nl/data/tadirahActivity/filter) | `*` | CM | [TADIRAH classifier for research activities](http://tadirah.dariah.eu/vocab/index.php).
+tadirahTechnique | Technique(s) | [tadirahTechnique](https://dariah-beta.dans.knaw.nl/data/tadirahTechnique/filter) | `*` | CM | [TADIRAH classifier for research techniques](http://tadirah.dariah.eu/vocab/index.php).
+discipline | Disciplines | [discipline](https://dariah-beta.dans.knaw.nl/data/discipline/filter) | * | CM | Disciplines associated with the contribution. This is an open list. You can add a new discipline if the one you are looking for is not in the list. Please use with restraint!
+keyword | Keywords | [keyword](https://dariah-beta.dans.knaw.nl/data/keyword/filter) | * | CM | Keywords associated with the contribution. This is an open list. Add new keywords freely.
 creator | creator | user in DARIAH | `1` | SYS | the internal ID of a DARIAH-authenticated user. This is the person who entered the contribution data into the system which is not necessarily the author of the contribution. Cannot be supplied in an import serialization.
 editors | editors | users in DARIAH | `*` | SYS | the internal ID of DARIAH-authenticated users. These are persons to which the modification of contribution records have been delegated. Cannot be supplied in an import serialization.
 created on | dateCreated | datetime | `1` | SYS | date and time when a contribution record has been created in this system. 
