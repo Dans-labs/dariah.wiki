@@ -10,7 +10,7 @@
 ### Contributions
 * [Browse contributions](Browse-contributions)
 * [Create contribution](Create-Contribution)
-* [Core metadata fields](Contrib-Fields)
+* [Core metadata fields](Core-metadata-fields)
 
 ### Assessments
 * [Self-assessment](self-assessment)
