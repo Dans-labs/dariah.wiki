@@ -2,30 +2,30 @@ For each contribution that is submitted via the Contribution Tool, a basic set o
 
 # Field table
 
-field name (API) | description | field name (web interface) | data type | multiplicity | kind
+field name | description | field name (web interface) | data type 
 --- | --- | --- | --- | --- | ---
-title | Title of the contribution | Title | string | `1` | CM
-year | year in which the contribution was published/delivered | Year | [year](https://dariah-beta.dans.knaw.nl/data/year/list) | `1` | CM
-country | country where the contribution is "owned"/administered | Country | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) | `1` | CM
-vcc | Virtual Competence Centres (a division within DARIAH) under whose competence the contribution is classified | VCC | [vcc](https://dariah-beta.dans.knaw.nl/data/vcc/list) | `+` | CM
-typeContribution | the type of the contribution, i.e. the type of activity or resource that is performed/delivered by the contribution | Type | [typeContribution](https://dariah-beta.dans.knaw.nl/data/typeContribution/list) only green ones are currently valid | `1` | CM
-description | full-text description of the contribution |Description | markdown | `1` | CM
-costTotal | the cost in € incurred to create the contribution |cost (total) | number | `1` | CM
-costDescription | full-text derivation of the cost of thge contribution  | cost (description) | markdown | `1` | CM
-contactPersonName | full name of the person who acts as primary point of contact for the contribution. This may be a someone different from the author of this contribution record. | contact person | string | `1` | CM
-contactPersonEmail | a list of emails through which the contact person can be reached | contact email | email | `+` | CM
-urlContribution | a list of urls that point to the contribution online | Contribution url | url | `+` | CM
-urlAcademic | a list of urls of academic publications that are central to the contribution | Academic url | url | `+` | CM
-tadirahObject | [TADIRAH classifier for research objects](http://tadirah.dariah.eu/vocab/index.php). | Object(s) | [tadirahObject](https://dariah-beta.dans.knaw.nl/data/tadirahObject/filter) | `*` | CM
-tadirahActivity | [TADIRAH classifier for research activities](http://tadirah.dariah.eu/vocab/index.php). | Activity(ies) | [tadirahActivity](https://dariah-beta.dans.knaw.nl/data/tadirahActivity/filter) | `*` | CM
-tadirahTechnique | [TADIRAH classifier for research techniques](http://tadirah.dariah.eu/vocab/index.php). | Technique(s) | [tadirahTechnique](https://dariah-beta.dans.knaw.nl/data/tadirahTechnique/filter) | `*` | CM
-discipline | Disciplines associated with the contribution. This is an open list. You can add a new discipline if the one you are looking for is not in the list. Please use with restraint! | Disciplines | [discipline](https://dariah-beta.dans.knaw.nl/data/discipline/filter) | * | CM
-keyword | Keywords associated with the contribution. This is an open list. Add new keywords freely. | Keywords | [keyword](https://dariah-beta.dans.knaw.nl/data/keyword/filter) | * | CM
-creator | the internal ID of a DARIAH-authenticated user. This is the person who entered the contribution data into the system which is not necessarily the author of the contribution. Cannot be supplied in an import serialization. | creator | user in DARIAH | `1` | SYS
-editors | the internal ID of DARIAH-authenticated users. These are persons to which the modification of contribution records have been delegated. Cannot be supplied in an import serialization. | editors | users in DARIAH | `*` | SYS
-created on | date and time when a contribution record has been created in this system.  | dateCreated | datetime | `1` | SYS
-created on | date and time when a contribution record has been created in this system.  | dateCreated | datetime | `1` | SYS
-modified | a string summarizing the modifications that have happened to the contribution. It is basically a list of datetimes and people that have applied a modification. The persons have been consolidated (i.e. their ID has been replaced by their name). The list has been weeded out: only the last modification of days before today will be preserved. | modified | string | `1` | SYS
+title | Title of the contribution | Title | string 
+year | year in which the contribution was published/delivered | Year | [year](https://dariah-beta.dans.knaw.nl/data/year/list) 
+country | country where the contribution is "owned"/administered | Country | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) 
+vcc | Virtual Competence Centres (a division within DARIAH) under whose competence the contribution is classified | VCC | [vcc](https://dariah-beta.dans.knaw.nl/data/vcc/list) 
+typeContribution | the type of the contribution, i.e. the type of activity or resource that is performed/delivered by the contribution | Type | [typeContribution](https://dariah-beta.dans.knaw.nl/data/typeContribution/list) only green ones are currently valid 
+description | full-text description of the contribution |Description | markdown 
+costTotal | the cost in € incurred to create the contribution |cost (total) | number 
+costDescription | full-text derivation of the cost of thge contribution  | cost (description) | markdown 
+contactPersonName | full name of the person who acts as primary point of contact for the contribution. This may be a someone different from the author of this contribution record. | contact person | string 
+contactPersonEmail | a list of emails through which the contact person can be reached | contact email | email 
+urlContribution | a list of urls that point to the contribution online | Contribution url | url 
+urlAcademic | a list of urls of academic publications that are central to the contribution | Academic url | url 
+tadirahObject | [TADIRAH classifier for research objects](http://tadirah.dariah.eu/vocab/index.php). | Object(s) | [tadirahObject](https://dariah-beta.dans.knaw.nl/data/tadirahObject/filter) 
+tadirahActivity | [TADIRAH classifier for research activities](http://tadirah.dariah.eu/vocab/index.php). | Activity(ies) | [tadirahActivity](https://dariah-beta.dans.knaw.nl/data/tadirahActivity/filter) 
+tadirahTechnique | [TADIRAH classifier for research techniques](http://tadirah.dariah.eu/vocab/index.php). | Technique(s) | [tadirahTechnique](https://dariah-beta.dans.knaw.nl/data/tadirahTechnique/filter) 
+discipline | Disciplines associated with the contribution. This is an open list. You can add a new discipline if the one you are looking for is not in the list. Please use with restraint! | Disciplines | [discipline](https://dariah-beta.dans.knaw.nl/data/discipline/filter) 
+keyword | Keywords associated with the contribution. This is an open list. Add new keywords freely. | Keywords | [keyword](https://dariah-beta.dans.knaw.nl/data/keyword/filter)
+creator | the internal ID of a DARIAH-authenticated user. This is the person who entered the contribution data into the system which is not necessarily the author of the contribution. Cannot be supplied in an import serialization. | creator | user in DARIAH
+editors | the internal ID of DARIAH-authenticated users. These are persons to which the modification of contribution records have been delegated. Cannot be supplied in an import serialization. | editors | users in DARIAH
+created on | date and time when a contribution record has been created in this system.  | dateCreated | datetime 
+created on | date and time when a contribution record has been created in this system.  | dateCreated | datetime 
+modified | a string summarizing the modifications that have happened to the contribution. It is basically a list of datetimes and people that have applied a modification. The persons have been consolidated (i.e. their ID has been replaced by their name). The list has been weeded out: only the last modification of days before today will be preserved. | modified | string
 
 # Legend
 
