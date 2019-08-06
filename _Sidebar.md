@@ -17,7 +17,7 @@
 ### Assessments
 * [Create self-assessment](self-assessment)
 * [Assessment criteria 'Services'](Assessment-criteria-'Services')
-* 
+* [Assessment criteria 'Activities'](Assessment-criteria-'Activities')
 
 ### Reviews
 * [Start review](Start-review)
