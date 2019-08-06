@@ -1,29 +1,8 @@
-# Project
-Within the
-[DARIAH](https://www.dariah.eu)
-research infrastructure the need to collect,
-disseminate and monitor the contributions offered to the infrastructure has always been present.
-Work package 5 of the DARIAH
-[Humanities at Scale (HaS)](http://has.dariah.eu)
-project has explored
-and described the activities and structure required to sustain these needs,
-resulting in the DARIAH contributions concept and procedure including a supporting online tool. 
-
 # Contributions
-The contributions to the DARIAH infrastructure consist either of services,
-being repeatable actions, or activities, which have a more unique/ oneBtime character.
-They are collected for several reasons. First of all, dissemination to the Arts & Humanities (A&H) community;
-contributions offered to the infrastructure need to be visible to the users within the community,
-so they can be found and used. Secondly the compatibility of the contributions to the infrastructure;
-how compatible are the contributions to the infrastructure, how easily can they be (re)used and/or
-combined with other services and last but not least monitoring of the variety and
-maturity of contributions as it is essential for the strategic planning and future development of the infrastructure. 
+According to the DARIAH statutes, member states contribute to the organization both in cash and in kind. Thus, since the foundation of the ERIC, DARIAH has dealt with the need to collect, disseminate and monitor the contributions offered to the infrastructure by the member states. The contributions to DARIAH break down into two main categories – activities and services – each of which is further subdivided into specific types. The main difference between the two categories is that services are iterative or continuous actions, while activities have a unique or one-time character. The different types of contributions are specified in detail in the DARIAH Integrated Service Reference Architecture, available as Annex 1 of [De Leeuw et al. 2017](https://hal.archives-ouvertes.fr/hal-01628733v2)).
 
-# Specifications
-The Contrib tool implements a registry of *contributions* with supports
-a workflow of (self)-assessing and reviewing contributions.
+# Humanities at Scale project
+Within the [Humanities at Scale (HaS) project](http://has.dariah.eu), Work Package 5 has explored and described the activities and structure required to sustain the systematic cataloguing of members states’ contributions. Its main goal was to create a process that enables assessing and reviewing the contributions, as well as reporting on contributions and selecting particular contributions as in-kinds. The process should enhance the visibility and dissemination of the contributions throughout the DARIAH community and beyond, and ultimately feed into strategic planning of DARIAH ERIC.
 
-The specifications of the contribution data and the workflow steps can be found in
-this [report](Documents/d5-1.pdf).
-
-
+# Workflow
+The process that was designed within the HaS project is described in detail in [D5.1: Report on Integrated Service Needs](https://hal.archives-ouvertes.fr/hal-01628733v2). The main output is the [Contribution Tool](https://dariah-beta.dans.knaw.nl/docs/about.md), which is not only a registry of contributions submitted by the member states enabling further dissemination, but also supports the workflow needed to assess the quality of the contributions. The underlying workflow basically follows a four-step process. First, the National Coordinator of each member state submits a contribution by describing it in a fixed set of core metadata. For selected contributions, National Coordinators then add a self-assessment consisting of a series of criteria that match the particular type of contribution. These self-assessments serve to determine how compatible the contributions are to the infrastructure, how easily can they be (re)used and/or combined with other services and last but not least monitoring of the variety and maturity of contributions as it is essential for the strategic planning and future development of the infrastructure. As a third step, the self-assessments are reviewed by DARIAH’s Joint Research Committee, extended with experts from within the DARIAH community. Finally, National Coordinators select which of the submitted contributions they wish to submit as in-kind contributions and produce final report over a fiscal year.
