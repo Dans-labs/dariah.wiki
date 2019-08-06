@@ -1,5 +1,1 @@
-This is the User Manual for the DARIAH contribution tool.
-
-The help topics are listed in the side bar on the right, under **User manual**.
-
-If you are new, they are best read from top to bottom.
+Welcome to the Wiki page of the DARIAH contribution tool. This page contains the user documentation for submitting, assessing, and reviewing contributions. Technical documentation is available on [this page](https://dans-labs.github.io/dariah/).
