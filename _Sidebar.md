@@ -1,6 +1,5 @@
 ## About
 * [Home](Home)
-* [Team](Team)
 * [Background](Background)
 
 
