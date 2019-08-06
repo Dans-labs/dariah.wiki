@@ -13,7 +13,7 @@ Type | Contributions break down into two main categories – activities and serv
 Description | Full-text description of the contribution. | markdown 
 cost (total) | The total cost in (Euro's) incurred to create the contribution. This field is not publicly visible, but can only be seen by the creator of a contribution record as well as by the NC of the country that submits the particular contribution. | number 
 cost (description) | Description of the calculation of the total cost of the contribution. This field is not publicly visible, but can only be seen by the creator of a contribution record as well as by the NC of the country that submits the particular contribution. | markdown 
-contact person | Full name of the person who acts as primary point of contact for the contribution. This may be a someone different from the creator of the contribution. | string 
+contact person | Full name of the person who acts as primary point of contact for the contribution. The contact person may be different from the creator of the contribution. | string 
 contact email | One or more email addresses via which the contact person can be contacted. | email 
 Contribution url | One or more urls that point directly to the contribution online (e.g. to a portal, database, tool, etc.). | url 
 Academic url | One or more urls that are central to the contribution (e.g. project page, academic publications, etc.) | url 
