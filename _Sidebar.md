@@ -15,8 +15,8 @@
 
 ### Contributions
 * [Core metadata fields](Core-metadata-fields)
-* [Services](Services)
-* [Activities](Activities)
+* [Services subtypes](Services)
+* [Activities subtypes](Activities)
 
 ### Assessments
 * [Assessment criteria 'Services'](Assessment-criteria-'Services')
