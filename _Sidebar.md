@@ -8,7 +8,7 @@
 ## User manual
 
 ### Contributions
-* [Contributions overview](Contributions-Overview)
+* [Browse](Contributions-Overview)
 * [Create contribution](Create-Contribution)
 * [Fields](Contrib-Fields)
 
