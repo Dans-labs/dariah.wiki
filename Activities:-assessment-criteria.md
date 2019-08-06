@@ -1,0 +1,1 @@
+Unlike the Services, Activities have no General assessment criteria, just subtype specific assessment criteria and /or extra meta data fields.
