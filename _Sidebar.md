@@ -13,5 +13,9 @@
 * [Core metadata fields](Core-metadata-fields)
 
 ### Assessments
-* [Self-assessment](self-assessment)
+* [Create self-assessment](self-assessment)
+* [Assessment criteria - Services]
+* [Assessment criteria - Activities]
+
+### Reviews
 * [Review](review)
