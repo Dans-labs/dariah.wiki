@@ -6,8 +6,8 @@ For each contribution that is submitted via the [Contribution Tool](https://dari
 field name | description | data type 
 --- | --- | ---
 Title | Title of the contribution | string 
-Year | year in which the contribution was published/delivered | [year](https://dariah-beta.dans.knaw.nl/data/year/list) 
-Country | country where the contribution is "owned"/administered | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) 
+Year | Year in which the contribution was submitted | [year](https://dariah-beta.dans.knaw.nl/data/year/list) 
+Country | Country that submits the contribution. It is not possible (yet) to enter multiple county. If a contributions is an international collaboration, please enter the country that administers the project or submit each sub-part of a project as a separate contribution by another country. | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) 
 VCC | Virtual Competence Centres (a division within DARIAH) under whose competence the contribution is classified | [vcc](https://dariah-beta.dans.knaw.nl/data/vcc/list) 
 Type | the type of the contribution, i.e. the type of activity or resource that is performed/delivered by the contribution | [typeContribution](https://dariah-beta.dans.knaw.nl/data/typeContribution/list) (only types marked in green are currently valid)
 Description | full-text description of the contribution | markdown 
