@@ -7,7 +7,7 @@ field name | description | data type
 --- | --- | ---
 Title | Title of the contribution | string 
 Year | Year in which the contribution was submitted | [year](https://dariah-beta.dans.knaw.nl/data/year/list) 
-Country | Country that submits the contribution. It is not possible (yet) to enter multiple county. If a contributions is an international collaboration, please enter the country that administers the project or submit each sub-part of a project as a separate contribution by another country. | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) 
+Country | Country that submits the contribution. It is not possible (yet) to enter multiple countries. If a contributions is an international collaboration, please enter the country that administers the project. Alternatively, each country could submit a sub-part of the project as a separate contribution. | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) 
 VCC | Virtual Competence Centres (a division within DARIAH) under whose competence the contribution is classified | [vcc](https://dariah-beta.dans.knaw.nl/data/vcc/list) 
 Type | the type of the contribution, i.e. the type of activity or resource that is performed/delivered by the contribution | [typeContribution](https://dariah-beta.dans.knaw.nl/data/typeContribution/list) (only types marked in green are currently valid)
 Description | full-text description of the contribution | markdown 
