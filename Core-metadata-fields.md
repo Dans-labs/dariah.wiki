@@ -10,13 +10,13 @@ Year | Year in which the contribution was submitted. | [year](https://dariah-bet
 Country | Country that submits the contribution. It is not (yet) possible to enter multiple countries. If a contributions is an international collaboration, please enter the country that administers the project. Alternatively, each country could submit a sub-part of the collaborative project as a separate contribution. | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) 
 VCC | [Virtual Competency Centre](https://www.dariah.eu/about/organisation-and-governance/) whose competence corresponds to the contribution. The value in this field is used by the CIO to assign reviewers with the adequate expertise to review this particular contribution. If the contribution concerns the time invested in a Working Group (e.g. by Working Group Chairs), choose 'Working Group'. If the contribution concerns DARIAH Coordination in general (e.g. the work of VCC Chairs, participation in one of the central bodies, etc.), choose 'Coordination'. | [vcc](https://dariah-beta.dans.knaw.nl/data/vcc/list) 
 Type | Contributions break down into two main categories – activities and services – each of which is further subdivided into specific types. The main difference between the two categories is that services are iterative or continuous actions, while activities have a unique or one-time character. The different types of contributions are specified in detail in the DARIAH Integrated Service Reference Architecture, available as Annex 1 of De Leeuw et al 2017). | [typeContribution](https://dariah-beta.dans.knaw.nl/data/typeContribution/list) (only types marked in green are currently valid)
-Description | full-text description of the contribution | markdown 
-cost (total) | the cost in € incurred to create the contribution | number 
-cost (description) | full-text derivation of the cost of thge contribution  | markdown 
-contact person | full name of the person who acts as primary point of contact for the contribution. This may be a someone different from the author of this contribution record. | string 
-contact email | a list of emails through which the contact person can be reached | email 
-Contribution url | a list of urls that point to the contribution online | url 
-Academic url | a list of urls of academic publications that are central to the contribution | url 
+Description | Full-text description of the contribution. | markdown 
+cost (total) | The total cost in (Euro's) incurred to create the contribution. | number 
+cost (description) | Description of the calculation of the total cost of the contribution.  | markdown 
+contact person | Full name of the person who acts as primary point of contact for the contribution. This may be a someone different from the creator of the contribution. | string 
+contact email | One or more emails via which the contact person can be contacted. | email 
+Contribution url | One or more urls that point directly to the contribution online. | url 
+Academic url | One or more urls that are central to the contribution (e.g. project page, academic publications, etc.) | url 
 Object(s) | [TADIRAH classifier for research objects](http://tadirah.dariah.eu/vocab/index.php). | [tadirahObject](https://dariah-beta.dans.knaw.nl/data/tadirahObject/filter) 
 Activity(ies) | [TADIRAH classifier for research activities](http://tadirah.dariah.eu/vocab/index.php). | [tadirahActivity](https://dariah-beta.dans.knaw.nl/data/tadirahActivity/filter) 
 Technique(s) | [TADIRAH classifier for research techniques](http://tadirah.dariah.eu/vocab/index.php). | [tadirahTechnique](https://dariah-beta.dans.knaw.nl/data/tadirahTechnique/filter) 
