@@ -4,4 +4,4 @@ Unlike the Services, Activities have no general assessment criteria that are app
 
 Subtype | Description | Examples
 ---|---|---
-Event | Any event organised in the field of digital arts and humanities and cultural heritage that is relevant to the DARIAH Community. | Lecture, symposium, workshop, conferences, training day(s), summer/ spring/ winter school, academic course, academic program, MOOCs and other forms of online education
+[Event](Event) | Any event organised in the field of digital arts and humanities and cultural heritage that is relevant to the DARIAH Community. | Lecture, symposium, workshop, conferences, training day(s), summer/ spring/ winter school, academic course, academic program, MOOCs and other forms of online education
