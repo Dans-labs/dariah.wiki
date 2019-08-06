@@ -1,4 +1,4 @@
-Here are the descriptions of the fields of a contribution record.
+For each contribution that is submitted via the Contribution Tool, a basic set of core metadata needs to be provided. These core metadata are publicly visible on the main page of the Contribution Tool, except for the 'cost (total)' field and the 'cost (description)' field. In the table below, each core metadata field is described in more detail.
 
 # Field table
 
@@ -64,4 +64,3 @@ The kind of data in a field:
 
 * CM = Core Metadata: essential metadata of the contribution; in import scripts: only supply these fields;
 * SYS = system information: the system manages these fields, they cannot be imported.
-
