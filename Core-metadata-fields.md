@@ -5,10 +5,10 @@ For each contribution that is submitted via the [Contribution Tool](https://dari
 
 field name | description | data type 
 --- | --- | ---
-Title | Title of the contribution | string 
-Year | Year in which the contribution was submitted | [year](https://dariah-beta.dans.knaw.nl/data/year/list) 
-Country | Country that submits the contribution. It is not possible (yet) to enter multiple countries. If a contributions is an international collaboration, please enter the country that administers the project. Alternatively, each country could submit a sub-part of the project as a separate contribution. | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) 
-VCC | Virtual Competence Centres (a division within DARIAH) under whose competence the contribution is classified | [vcc](https://dariah-beta.dans.knaw.nl/data/vcc/list) 
+Title | Title of the contribution. | string 
+Year | Year in which the contribution was submitted. | [year](https://dariah-beta.dans.knaw.nl/data/year/list) 
+Country | Country that submits the contribution. It is not (yet) possible to enter multiple countries. If a contributions is an international collaboration, please enter the country that administers the project. Alternatively, each country could submit a sub-part of the collaborative project as a separate contribution. | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) 
+VCC | [Virtual Competency Centre](https://www.dariah.eu/about/organisation-and-governance/#vcc1) under whose competence the contribution is classified. The value in this field is used by the CIO to assign reviewers with the adequate expertise to each contribution. | [vcc](https://dariah-beta.dans.knaw.nl/data/vcc/list) 
 Type | the type of the contribution, i.e. the type of activity or resource that is performed/delivered by the contribution | [typeContribution](https://dariah-beta.dans.knaw.nl/data/typeContribution/list) (only types marked in green are currently valid)
 Description | full-text description of the contribution | markdown 
 cost (total) | the cost in € incurred to create the contribution | number 
