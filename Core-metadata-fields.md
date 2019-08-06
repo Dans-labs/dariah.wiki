@@ -3,7 +3,7 @@ For each contribution that is submitted via the Contribution Tool, a basic set o
 # Field table
 
 field name | description | field name (web interface) | data type 
---- | --- | --- | --- | --- | ---
+--- | --- | --- | --- 
 title | Title of the contribution | Title | string 
 year | year in which the contribution was published/delivered | Year | [year](https://dariah-beta.dans.knaw.nl/data/year/list) 
 country | country where the contribution is "owned"/administered | Country | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) 
