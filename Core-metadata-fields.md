@@ -17,7 +17,7 @@ contact person | Full name of the person who acts as primary point of contact fo
 contact email | One or more email addresses via which the contact person can be contacted. | email 
 Contribution url | One or more urls that point directly to the contribution online (e.g. to a portal, database, tool, etc.). | url 
 Academic url | One or more urls that are central to the contribution (e.g. project page, academic publications, etc.) | url 
-Object(s) | [TADIRAH classifier for research objects](http://tadirah.dariah.eu/vocab/index.php). | [tadirahObject](https://dariah-beta.dans.knaw.nl/data/tadirahObject/filter) 
+Object(s) | TaDiRAH classifier for [research objects](http://tadirah.dariah.eu/vocab/index.php?tema=55). See also the [TaDiRAH project page](https://github.com/dhtaxonomy/TaDiRAH) on GitHub| [tadirahObject](https://dariah-beta.dans.knaw.nl/data/tadirahObject/filter) 
 Activity(ies) | [TADIRAH classifier for research activities](http://tadirah.dariah.eu/vocab/index.php). | [tadirahActivity](https://dariah-beta.dans.knaw.nl/data/tadirahActivity/filter) 
 Technique(s) | [TADIRAH classifier for research techniques](http://tadirah.dariah.eu/vocab/index.php). | [tadirahTechnique](https://dariah-beta.dans.knaw.nl/data/tadirahTechnique/filter) 
 Disciplines | Disciplines associated with the contribution. This is an open list. You can add a new discipline if the one you are looking for is not in the list. Please use with restraint! | [discipline](https://dariah-beta.dans.knaw.nl/data/discipline/filter) 
