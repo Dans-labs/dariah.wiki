@@ -1,1 +1,1 @@
-Welcome to the Wiki page of the DARIAH contribution tool. This page contains the user documentation for submitting, assessing, and reviewing contributions. Technical documentation is available on [this page](https://dans-labs.github.io/dariah/).
+Welcome to the Wiki page of the DARIAH contribution tool. This Wiki contains the user documentation for submitting, assessing, and reviewing contributions. Technical documentation is available on [this page](https://dans-labs.github.io/dariah/).
