@@ -1,24 +1,5 @@
 [![logo](Images/contrib.png)](https://dariah-beta.dans.knaw.nl)
 
-All about the [DARIAH contribution tool](https://dariah-beta.dans.knaw.nl)
+DARIAH member states contribute to the DARIAH community with a diverse range of resources, services and activities. These national contributions are collected and disseminated through the online Contribution Tool. Each contribution is described using a basic set of core metadata and classified according to the types described in a reference architecture [link to deliverable: https://hal.archives-ouvertes.fr/hal-01628733v2] that was developed in the Humanities at Scale project [link to HaS: http://has.dariah.eu]. In addition to the publicly available core metadata, internally contributions are evaluated through a self-assessment and peer review process. 
 
-* [Team](Team)
-* [Background](Background)
-* [How to use the tool](#how-to-work-with-contributions)
-
-# How to work with contributions
-In the contribution tool you can just browse
-[contributions](https://dariah-beta.dans.knaw.nl/data/contrib/filter).
-In the sidebar you can make a selection based on the details of contributions.
-
-Read [more...](Contrib-Overview)
-
-On the right, you see the contributions that match your criteria.
-You can open them for more details, and if you are permitted, you can edit them.
-
-Read [more...](Contrib-Edit)
-
-If you have entered a contribution, you can start a
-[self-assessment](https://dariah-beta.dans.knaw.nl/data/assessment).
-
-Read [more...](Assessment-Entry)
+[A visual analytics of part of the content](https://hal.archives-ouvertes.fr/hal-02196707) was presented at the DARIAH Annual Event 2019 in Warsaw. [Technical documentation](https://dans-labs.github.io/dariah/) as well as user documentation is available online. If you have further question please contact the [DARIAH CIO] (mailto:dariah-cio@dariah.eu).
