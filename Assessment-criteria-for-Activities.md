@@ -1,4 +1,4 @@
-Unlike the Services, Activities have no general assessment criteria that are applicable to all subtypes. Instead, each subtype has specific assessment criteria and/or extra meta data fields. The table below gives an overview of the different subtypes. A more detailed description of each subtype as well as the subtype specific criteria is available by clicking on the link to a specific subtype in the table.
+Unlike the Services, Activities have no general assessment criteria that are applicable to all subtypes. Instead, each subtype has specific assessment criteria and/or extra meta data fields. The table below gives an overview of the different subtypes. A more detailed description of each subtype as well as the subtype specific criteria is available by clicking on the link to a specific subtype in the table. A comprehensive overview of the datamodel is given in the DARIAH Integrated Service Reference Architecture, available as Annex 1 to [De Leeuw et al. 2017](https://hal.archives-ouvertes.fr/hal-01628733v2/document).
 
 ***
 
