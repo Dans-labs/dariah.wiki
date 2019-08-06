@@ -1,6 +1,6 @@
-[![logo](Images/contrib.png)](https://dariah-beta.dans.knaw.nl)
-
 Welcome to the Wiki page of the DARIAH contribution tool. This Wiki contains the user documentation for submitting, assessing, and reviewing contributions to the DARIAH-ERIC. 
+
+[![logo](Images/contrib.png)](https://dariah-beta.dans.knaw.nl)
 
 DARIAH member states contribute to the DARIAH community with a diverse range of resources, services and activities. These national contributions are collected and disseminated through the online [Contribution Tool](https://dariah-beta.dans.knaw.nl). 
 
