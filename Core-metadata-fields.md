@@ -3,62 +3,23 @@ For each contribution that is submitted via the [Contribution Tool](https://dari
 
 ***
 
-field name | description | field name (web interface) | data type 
---- | --- | --- | --- 
-Title | Title of the contribution | Title | string 
-Year | year in which the contribution was published/delivered | Year | [year](https://dariah-beta.dans.knaw.nl/data/year/list) 
-Country | country where the contribution is "owned"/administered | Country | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) 
-VCC | Virtual Competence Centres (a division within DARIAH) under whose competence the contribution is classified | VCC | [vcc](https://dariah-beta.dans.knaw.nl/data/vcc/list) 
-Type | the type of the contribution, i.e. the type of activity or resource that is performed/delivered by the contribution | Type | [typeContribution](https://dariah-beta.dans.knaw.nl/data/typeContribution/list) only green ones are currently valid 
-Description | full-text description of the contribution |Description | markdown 
-cost (total) | the cost in € incurred to create the contribution |cost (total) | number 
-cost (description) | full-text derivation of the cost of thge contribution  | cost (description) | markdown 
-contact person | full name of the person who acts as primary point of contact for the contribution. This may be a someone different from the author of this contribution record. | contact person | string 
-contact email | a list of emails through which the contact person can be reached | contact email | email 
-Contribution url | a list of urls that point to the contribution online | Contribution url | url 
-Academic url | a list of urls of academic publications that are central to the contribution | Academic url | url 
-Object(s) | [TADIRAH classifier for research objects](http://tadirah.dariah.eu/vocab/index.php). | Object(s) | [tadirahObject](https://dariah-beta.dans.knaw.nl/data/tadirahObject/filter) 
-Activity(ies) | [TADIRAH classifier for research activities](http://tadirah.dariah.eu/vocab/index.php). | Activity(ies) | [tadirahActivity](https://dariah-beta.dans.knaw.nl/data/tadirahActivity/filter) 
-Technique(s) | [TADIRAH classifier for research techniques](http://tadirah.dariah.eu/vocab/index.php). | Technique(s) | [tadirahTechnique](https://dariah-beta.dans.knaw.nl/data/tadirahTechnique/filter) 
-Disciplines | Disciplines associated with the contribution. This is an open list. You can add a new discipline if the one you are looking for is not in the list. Please use with restraint! | Disciplines | [discipline](https://dariah-beta.dans.knaw.nl/data/discipline/filter) 
-Keywords | Keywords associated with the contribution. This is an open list. Add new keywords freely. | Keywords | [keyword](https://dariah-beta.dans.knaw.nl/data/keyword/filter)
-editors | the internal ID of DARIAH-authenticated users. These are persons to which the modification of contribution records have been delegated. Cannot be supplied in an import serialization. | editors | users in DARIAH
-
-
-# Legend
-
-## field name (API)
-
-The field name that should be used in import/export scripts.
-
-## field name (web interface)
-
-How the field name appears on the web interface of the contribution tool.
-
-## data type
-
-The digital type of the field contents:
-
-* string = UNICODE-UTF8 text string
-* markdown = UNICODE-UTF8 text string, will be interpreted as Markdown
-* email = a syntactically valid email address
-* url = a syntactically valid url
-* number = integer
-* datetime = date and time in [ISO 8601 format](https://en.wikipedia.org/wiki/ISO_8601)
-* *table* = a value that is enumerated in a related table; click the link to see its values
-
-## multiplicity
-
-How many values the field can take: 
-
-* `?` zero values or one value
-* `1` exactly one value
-* `*` zero or more values
-* `+` one or more values
-
-## kind
-
-The kind of data in a field:
-
-* CM = Core Metadata: essential metadata of the contribution; in import scripts: only supply these fields;
-* SYS = system information: the system manages these fields, they cannot be imported.
+field name | description | data type 
+--- | --- | ---
+Title | Title of the contribution | string 
+Year | year in which the contribution was published/delivered | [year](https://dariah-beta.dans.knaw.nl/data/year/list) 
+Country | country where the contribution is "owned"/administered | [country](https://dariah-beta.dans.knaw.nl/data/country/grid) 
+VCC | Virtual Competence Centres (a division within DARIAH) under whose competence the contribution is classified | [vcc](https://dariah-beta.dans.knaw.nl/data/vcc/list) 
+Type | the type of the contribution, i.e. the type of activity or resource that is performed/delivered by the contribution | [typeContribution](https://dariah-beta.dans.knaw.nl/data/typeContribution/list) (only types marked in green are currently valid)
+Description | full-text description of the contribution | markdown 
+cost (total) | the cost in € incurred to create the contribution | number 
+cost (description) | full-text derivation of the cost of thge contribution  | markdown 
+contact person | full name of the person who acts as primary point of contact for the contribution. This may be a someone different from the author of this contribution record. | string 
+contact email | a list of emails through which the contact person can be reached | email 
+Contribution url | a list of urls that point to the contribution online | url 
+Academic url | a list of urls of academic publications that are central to the contribution | url 
+Object(s) | [TADIRAH classifier for research objects](http://tadirah.dariah.eu/vocab/index.php). | [tadirahObject](https://dariah-beta.dans.knaw.nl/data/tadirahObject/filter) 
+Activity(ies) | [TADIRAH classifier for research activities](http://tadirah.dariah.eu/vocab/index.php). | [tadirahActivity](https://dariah-beta.dans.knaw.nl/data/tadirahActivity/filter) 
+Technique(s) | [TADIRAH classifier for research techniques](http://tadirah.dariah.eu/vocab/index.php). | [tadirahTechnique](https://dariah-beta.dans.knaw.nl/data/tadirahTechnique/filter) 
+Disciplines | Disciplines associated with the contribution. This is an open list. You can add a new discipline if the one you are looking for is not in the list. Please use with restraint! | [discipline](https://dariah-beta.dans.knaw.nl/data/discipline/filter) 
+Keywords | Keywords associated with the contribution. This is an open list. Add new keywords freely. | [keyword](https://dariah-beta.dans.knaw.nl/data/keyword/filter)
+editors | the internal ID of DARIAH-authenticated users. These are persons to which the modification of contribution records have been delegated. Cannot be supplied in an import serialization. users in DARIAH
