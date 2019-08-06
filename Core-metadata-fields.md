@@ -23,10 +23,7 @@ Technique(s) | [TADIRAH classifier for research techniques](http://tadirah.daria
 Disciplines | Disciplines associated with the contribution. This is an open list. You can add a new discipline if the one you are looking for is not in the list. Please use with restraint! | Disciplines | [discipline](https://dariah-beta.dans.knaw.nl/data/discipline/filter) 
 Keywords | Keywords associated with the contribution. This is an open list. Add new keywords freely. | Keywords | [keyword](https://dariah-beta.dans.knaw.nl/data/keyword/filter)
 editors | the internal ID of DARIAH-authenticated users. These are persons to which the modification of contribution records have been delegated. Cannot be supplied in an import serialization. | editors | users in DARIAH
-creator | the internal ID of a DARIAH-authenticated user. This is the person who entered the contribution data into the system which is not necessarily the author of the contribution. Cannot be supplied in an import serialization. | creator | user in DARIAH
-created on | date and time when a contribution record has been created in this system.  | dateCreated | datetime 
-created on | date and time when a contribution record has been created in this system.  | dateCreated | datetime 
-modified | a string summarizing the modifications that have happened to the contribution. It is basically a list of datetimes and people that have applied a modification. The persons have been consolidated (i.e. their ID has been replaced by their name). The list has been weeded out: only the last modification of days before today will be preserved. | modified | string
+
 
 # Legend
 
