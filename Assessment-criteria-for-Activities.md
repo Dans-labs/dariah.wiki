@@ -1,4 +1,4 @@
-Unlike the Services, Activities have no general assessment criteria that are applicable to all subtypes. Instead, each subtype has specific assessment criteria and/or extra meta data fields. The table below gives an overview of the different subtypes. A more detailed description of each subtype as well as the subtype specific criteria are accessible via the menu bar.
+Unlike the Services, Activities have no general assessment criteria that are applicable to all subtypes. Instead, each subtype has specific assessment criteria and/or extra meta data fields. The table below gives an overview of the different subtypes. A more detailed description of each subtype as well as the subtype specific criteria is available by clicking on the links in the table.
 
 ***
 
