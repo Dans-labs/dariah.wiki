@@ -9,5 +9,5 @@ Underlying software | Detail which software underlies the service. If the softwa
 ***
 Assessment criterion | Description
 ---|---
-Maturity level | Indicate whether the service an ad hoc service (proof of concept), whether it is repeatable (best effort basis, could change or go offline), or the service is managed (stable and long-term commitment in place)
-Access to resources | (Online) access to resources (datasets) offered by the content provider. This can be raw data, (web) applications offering rich access to data, or web services that allow a programmatic access to the data (API). The granularity of the described resources is up to the content provider, but we encourage a high-level description of whole coherent collections of resources. | 
+Maturity level | Indicate whether the service an ad hoc service (proof of concept), whether it is repeatable (best effort basis, could change or go offline), or the service is managed (stable and long-term commitment in place).
+Support level |  | 
