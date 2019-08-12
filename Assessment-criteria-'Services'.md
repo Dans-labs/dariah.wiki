@@ -3,7 +3,7 @@ All Services are assessed with a set of general assessment criteria. In addition
 ***
 Extra metadata | Criterion | Description
 ---|---|---
-Support contct |  | Provide contact details (email address, or other means of soliciting support, like issue tracker, helpdesk, feedback form).
-Processing service | A (digital) service that applies some algorithmic processing (statistical analysis, annotation) on given data, or provides means to edit/curate data (e.g. web interface for collaborative editing). Ideally, processing services are connected seamlessly with hosting service to appear to a user as one (virtual research) environment. | Conversion services, digitisation/OCR, annotation & enrichment, collaborative text editors (etherpad, wiki).
+Support contact |  | Provide contact details (email address, or other means of soliciting support, like issue tracker, helpdesk, feedback form).
+Underlying software |  | Detail which software underlies the service. If the software itself is being developed and maintained then it is a separate contribution: see heading 2.5 Software development.
 Support service | Support services support the use of a given service. | Helpdesk
 Access to resources | (Online) access to resources (datasets) offered by the content provider. This can be raw data, (web) applications offering rich access to data, or web services that allow a programmatic access to the data (API). The granularity of the described resources is up to the content provider, but we encourage a high-level description of whole coherent collections of resources. | 
