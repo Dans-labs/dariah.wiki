@@ -3,8 +3,8 @@ All Services are assessed with a set of general assessment criteria. In addition
 ***
 Extra metadata | Description
 ---|---
-Support contact |  | Provide contact details (email address, or other means of soliciting support, like issue tracker, helpdesk, feedback form).
-Underlying software |  | Detail which software underlies the service. If the software itself is being developed and maintained then it is a separate contribution: see heading 2.5 Software development.
+Support contact | Provide contact details (email address, or other means of soliciting support, like issue tracker, helpdesk, feedback form).
+Underlying software | Detail which software underlies the service. If the software itself is being developed and maintained then it is a separate contribution: see heading 2.5 Software development.
 
 ***
 Assessment criterion | Description
