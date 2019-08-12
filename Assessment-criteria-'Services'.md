@@ -1,9 +1,13 @@
-All Services are assessed with a set of general assessment criteria. In addition, for each subtype of Services extra metadata or additional criteria may be required. The table below specifies the general assessment criteria that are applied to all services. The type specific metadata and criteria are listed on another page.
+All Services are assessed with a set of general assessment criteria. In addition, for each subtype of Services extra metadata or additional criteria may be required. The tables below specify the extra metadata and general assessment criteria that apply to all services. The type specific metadata and criteria are listed on another page.
 
 ***
-Extra metadata | Criterion | Description
----|---|---
+Extra metadata | Description
+---|---
 Support contact |  | Provide contact details (email address, or other means of soliciting support, like issue tracker, helpdesk, feedback form).
 Underlying software |  | Detail which software underlies the service. If the software itself is being developed and maintained then it is a separate contribution: see heading 2.5 Software development.
+
+***
+Assessment criterion | Description
+---|---
 Support service | Support services support the use of a given service. | Helpdesk
 Access to resources | (Online) access to resources (datasets) offered by the content provider. This can be raw data, (web) applications offering rich access to data, or web services that allow a programmatic access to the data (API). The granularity of the described resources is up to the content provider, but we encourage a high-level description of whole coherent collections of resources. | 
