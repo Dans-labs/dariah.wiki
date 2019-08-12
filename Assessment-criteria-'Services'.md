@@ -18,5 +18,5 @@ Multilingual User Interface | Indicate whether the UI is available in English (w
 Impressum & Terms of Use | Indicate the availability of an Impressum (+ Info on use of cookies) & Terms of Use.
 API | Indicate whether the service exposes an API - programmatic access to (read and write) data; typically, RESTful web service, OAI-PMH endpoint, Feeds, but also an option to call the service/application via URL passing data as parameter.
 Monitoring | Indicate whether the service is monitored locally or by the DARIAH monitoring service (added value of being monitored by DARIAH is the sense of the service being part of one coherent infrastructure and an independent control instance).
-User statistics |  | 
-DARIAH login | |
+User statistics | Indicate whether user statistics are being collected via a an own solution or via DARIAH (user statistics via DARIAH allow to view the service in the context of the bigger infrastructure).
+DARIAH login | Indicate whether the service supports federated DARIAH login (Single-Sign-On, AAI via Shibboleth https://de.dariah.eu/en/aai), and/or via OpenID.
