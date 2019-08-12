@@ -1,4 +1,4 @@
-All Services are assessed with a set of general assessment criteria. In addition, for each subtype of Services extra metadata or additional criteria may be required. The tables below specify the extra metadata and general assessment criteria that apply to all services. The type specific metadata and criteria are listed on another page.
+All Services are assessed with a set of general assessment criteria. In addition, for each subtype of Services extra metadata or additional criteria may be required. The tables below specify the extra metadata and general assessment criteria that apply to all services. The type specific metadata and criteria are listed on page 24-30 of 
 
 ***
 Extra metadata | Description
