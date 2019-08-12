@@ -11,3 +11,12 @@ Assessment criterion | Description
 ---|---
 Maturity level | Indicate whether the service an ad hoc service (proof of concept), whether it is repeatable (best effort basis, could change or go offline), or the service is managed (stable and long-term commitment in place).
 Support level |  | 
+User documentation |  | 
+Developer documentation |  | 
+Administrator documentation |  | 
+Multilingual User Interface |  | 
+Impressum & Terms of Use |  | 
+API |  | 
+Monitoring |  | 
+User statistics |  | 
+DARIAH login | |
