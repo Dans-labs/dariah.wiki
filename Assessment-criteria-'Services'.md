@@ -14,9 +14,9 @@ Support level |  Indicate whether there is a support Contact, and whether or not
 User documentation |  Indicate whether user documentation is available (online or as contextual help in the application) and in what state it is (partial or comprehensive).
 Developer documentation | Indicate whether developer documentation is available (inline in the code and/or comprehensive documentation of the system architecture, functions and APIs as part of the software package or online) and in what state it is (partial or comprehensive).
 Administrator documentation | Indicate whether administrator documentation is available and in what state it is (partial or comprehensive).
-Multilingual User Interface |  | 
-Impressum & Terms of Use |  | 
-API |  | 
-Monitoring |  | 
+Multilingual User Interface | Indicate whether the UI is available in English (working language of DARIAH) and/or other languages, and its support for localisation, multi-script (allows to switching scripts in one input field) and right-to-left text (where applicable).
+Impressum & Terms of Use | Indicate the availability of an Impressum (+ Info on use of cookies) & Terms of Use.
+API | Indicate whether the service exposes an API - programmatic access to (read and write) data; typically, RESTful web service, OAI-PMH endpoint, Feeds, but also an option to call the service/application via URL passing data as parameter.
+Monitoring | Indicate whether the service is monitored locally or by the DARIAH monitoring service (added value of being monitored by DARIAH is the sense of the service being part of one coherent infrastructure and an independent control instance).
 User statistics |  | 
 DARIAH login | |
