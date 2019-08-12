@@ -11,7 +11,7 @@
 * [Browse contributions](Browse-contributions)
 * [Create contribution](Create-Contribution)
 * [Create self-assessment](self-assessment)
-* [Start review](Start-review)
+//* [Start review](Start-review)
 
 ### Contributions
 * [Core metadata fields](Core-metadata-fields)
